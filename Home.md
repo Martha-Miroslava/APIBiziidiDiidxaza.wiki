@@ -6,6 +6,4 @@
 
 * [Flujo de liberación de código](https://github.com/Martha-Miroslava/APIBiziidiDiidxaza/wiki/Flujo-de-liberaci%C3%B3n-de-c%C3%B3digo)
 
-* [Alcance]()
-
-* [Mockups]()
+* [Alcance](https://github.com/Martha-Miroslava/APIBiziidiDiidxaza/wiki/Alcance)
